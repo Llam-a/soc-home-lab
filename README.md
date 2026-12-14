@@ -56,7 +56,7 @@ Repo `pivot-web-to-ad-detection` nối kịch bản DVWA (cùng web01) với k�
 | T1190 Exploit Public-Facing Application | dvwa-sqli, pivot |
 | T1552.001 Credentials in Files | pivot |
 
-## Kỹ năng thể hiện
+## What did:
 
 - Dựng log pipeline (Universal Forwarder → Splunk) cho Windows, Linux và web server, kiểm tra từng bước.
 - Điều tra từ log thô, dựng timeline, phân biệt hoạt động của admin với kẻ tấn công.
