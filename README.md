@@ -35,7 +35,7 @@ flowchart LR
 | [lsass-pth-detection-lab](https://github.com/Llam-a/lsass-pth-detection-lab) | PowerShell ẩn → tắt Defender → dump LSASS → Pass-the-Hash sang máy khác | 4 |
 | [linux-endpoint-detection-lab](https://github.com/Llam-a/linux-endpoint-detection-lab) | SSH brute-force trên Ubuntu rồi cài SSH key làm cửa sau; auth.log + auditd FIM | 3 |
 | [dvwa-sqli-detection-lab](https://github.com/Llam-a/dvwa-sqli-detection-lab) | SQL injection vào DVWA, phát hiện trong Apache access log | 1 |
-| [pivot-web-to-ad-detection](https://github.com/Llam-a/pivot-web-to-ad-detection) | **Chuỗi xuyên nền tảng:** Command Injection trên web01 → lấy credential service account → admin trên WS01 | 2 |
+| [pivot-web-to-ad-detection](https://github.com/Llam-a/pivot-web-to-ad-detection) | **Chuỗi:** Command Injection trên web01 → lấy credential service account → admin trên WS01 | 2 |
 
 Repo `pivot-web-to-ad-detection` nối kịch bản DVWA (cùng web01) với kịch bản LSASS → Pass-the-Hash (cùng WS01), nên có thể đọc ba repo này thành một chuỗi từ web server vào domain.
 
